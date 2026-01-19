@@ -1,0 +1,11 @@
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\bin\Debug\net10.0\LogService.Domain.deps.json
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\bin\Debug\net10.0\LogService.Domain.dll
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\bin\Debug\net10.0\LogService.Domain.pdb
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\obj\Debug\net10.0\LogService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\obj\Debug\net10.0\LogService.Domain.AssemblyInfoInputs.cache
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\obj\Debug\net10.0\LogService.Domain.AssemblyInfo.cs
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\obj\Debug\net10.0\LogService.Domain.csproj.CoreCompileInputs.cache
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\obj\Debug\net10.0\LogService.Domain.dll
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\obj\Debug\net10.0\refint\LogService.Domain.dll
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\obj\Debug\net10.0\LogService.Domain.pdb
+Z:\CongThien\Temp\mini-projects\MiniProjects\src\services\log-service\LogService.Domain\obj\Debug\net10.0\ref\LogService.Domain.dll

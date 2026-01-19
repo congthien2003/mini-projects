@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/aspire/">
+    <Project Path="src/AspireApp/AspireApp.AppHost/AspireApp.AppHost.csproj" Id="e5ecb81d-ae87-4ada-bcaf-122c2da9c099" />
+    <Project Path="src/AspireApp/AspireApp.ServiceDefaults/AspireApp.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/src/proxy/">
+    <Project Path="src/proxy/MiniProject.Proxy/MiniProject.Proxy.csproj" />
+  </Folder>
+  <Folder Name="/src/services/" />
+  <Folder Name="/src/services/log/">
+    <Project Path="src/services/log-service/LogService.API/LogService.API.csproj" />
+    <Project Path="src/services/log-service/LogService.Domain/LogService.Domain.csproj" Id="411c0a6e-82b2-4d02-8203-098f018933dd" />
+    <Project Path="src/services/log-service/LogService.Infrastructure/LogService.Infrastructure.csproj" Id="ac5445e3-9a37-4364-871a-ae3b3a5775d8" />
+  </Folder>
+</Solution>
